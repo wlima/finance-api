@@ -1,0 +1,70 @@
+# =========================
+# GERAL / SISTEMA / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# AMBIENTE E VARIÁVEIS
+# =========================
+.env
+*.env
+.env.*
+!.env.example
+
+# =========================
+# BACKEND (Python / FastAPI)
+# =========================
+backend/venv/
+backend/env/
+backend/ENV/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+backend/.env
+
+# =========================
+# FRONTEND-WEB (React / Next.js)
+# =========================
+frontend-web/node_modules/
+frontend-web/.next/
+frontend-web/out/
+frontend-web/build/
+frontend-web/dist/
+frontend-web/.env*.local
+frontend-web/npm-debug.log*
+frontend-web/yarn-debug.log*
+frontend-web/yarn-error.log*
+frontend-web/pnpm-debug.log*
+
+# =========================
+# MOBILE-APP (React Native / Flutter)
+# =========================
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/build/
+mobile-app/android/.gradle/
+mobile-app/android/app/build/
+mobile-app/android/build/
+mobile-app/android/.local/
+mobile-app/ios/Pods/
+mobile-app/ios/DerivedData/
+mobile-app/ios/Flutter/App.framework/
+mobile-app/ios/Flutter/Flutter.framework/
+mobile-app/.env*.local
+
+# =========================
+# INFRAESTRUTURA E LOGS
+# =========================
+infra/data/
+infra/*.log
+*.log
